@@ -12,7 +12,6 @@ const connectDB = async (): Promise<void> => {
       serverSelectionTimeoutMS: 5000, // 5 seconds मा connect नभए error
       socketTimeoutMS: 45000, // 45 seconds सम्म operation wait गर्छ
     });
-
     console.log('✅ MongoDB Connected Successfully');
 
     mongoose.connection.on('connected', () => {
